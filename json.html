@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON and Synchronous</title>
+</head>
+<body>
+    <h2>Convert a Java Script object into string, and send to the server.</h2>
+    <p id="result"></p>
+    <p id="jsonstringify"></p>
+    <p id="jsonparse"></p>
+    <script>
+        var myObj = {name: "Riya", age:12, grade: 7};
+        var myJSON = JSON.stringify(myObj);
+        document.getElementById("jsonstringify").innerHTML = myJSON;
+        console.log(myJSON)
+
+        var newObj = JSON.parse(myJSON);
+        console.log(newObj)
+        document.getElementById("result").innerHTML = newObj.name;
+    </script>
+</body>
+</html>
